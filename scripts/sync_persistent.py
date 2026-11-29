@@ -1,3 +1,6 @@
+# DEPRECATED 2026-11-29：双向自动同步已废弃，曾误覆盖沙盒文件。
+# 唯一入口改为 /data/workspace/sandbox-bridge/sync.py（严格单向 push / pull）。
+# 详见 docs/CONTRACT.md。此文件仅作历史留存，不要再执行。
 #!/usr/bin/env python3
 """
 FileBridge · 跨对话持久区 ↔ 私有镜像仓库 双向增量同步
